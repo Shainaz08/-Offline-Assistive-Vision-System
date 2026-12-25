@@ -1,0 +1,14 @@
+.gradle/
+build/
+local.properties
+.idea/
+*.iml
+node_modules/
+dist/
+web/.vite/
+web/.env.local
+web/.env.*.local
+*.db
+*.db-shm
+*.db-wal
+

@@ -1,0 +1,15 @@
+{
+  "id": "/",
+  "name": "Offline Assistive Vision",
+  "short_name": "Assistive Vision",
+  "description": "A local-first assistive vision prototype.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#f4f7f3",
+  "theme_color": "#176d58",
+  "icons": [
+    { "src": "/icons/app-icon.svg", "sizes": "192x192 512x512", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}
